@@ -1,0 +1,16 @@
+# Allow study material in any directory.
+*
+!*/
+!*.md
+!*.mmd
+!*.mermaid
+!/.gitignore
+
+# Exclude local tooling, including its Markdown files.
+.idea/
+.vscode/
+.obsidian/
+.cache/
+.venv/
+node_modules/
+vendor/
